@@ -5,7 +5,7 @@
 - Micro SD card reader
 - A keyboard and an HDMI screen to connect your Pi _(So you can see it booting up)_
 
-## Getting the SD Card ready
+## Preparing the SD Card
 - Run Raspberry Pi Imager select your **Device**
 - From the OS section scroll to the bottom and select **Custom Image**
 - Browse and Select the Berryaudio SD card image you downloaded
