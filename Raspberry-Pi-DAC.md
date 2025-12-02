@@ -1,7 +1,9 @@
 <img src="https://berryaudio.org/images/hardware/dac/raspberrypi_dac_plus.png" width="400" />
 
-The drivers for this board are automatically loaded.\
-Since the device supports hardware volume control
+[More Information](https://www.raspberrypi.com/products/dac-plus/)
+
+- The drivers for this board are automatically loaded.
+- Hardware volume supported 
 
 In order to use this as a playback device the following configuration is required.
 
