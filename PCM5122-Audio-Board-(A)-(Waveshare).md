@@ -1,5 +1,3 @@
-## PCM5122 Audio Board (A) (Waveshare)
-
 ![PCM5122 Audio Board (A)](https://berryaudio.org/images/hardware/dac/pcm5122-audio-board-a-1.jpg)
 
 The drivers for this board are automatically loaded.\
