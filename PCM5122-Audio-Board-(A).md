@@ -1,7 +1,9 @@
 <img src="https://berryaudio.org/images/hardware/dac/pcm5122-audio-board-a-1.jpg" width="400" />
 
-The drivers for this board are automatically loaded.\
-Since the device supports hardware volume control
+[More Information](https://www.waveshare.com/pcm5122-audio-board-a.htm)
+
+- The drivers for this board are automatically loaded.
+- Hardware volume supported 
 
 In order to use this as a playback device the following configuration is required.
 
