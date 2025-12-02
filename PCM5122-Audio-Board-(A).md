@@ -1,4 +1,4 @@
-![PCM5122 Audio Board (A)](https://berryaudio.org/images/hardware/dac/pcm5122-audio-board-a-1.jpg)
+<img src="https://berryaudio.org/images/hardware/dac/pcm5122-audio-board-a-1.jpg" width="400" />
 
 The drivers for this board are automatically loaded.\
 Since the device supports hardware volume control
