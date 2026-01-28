@@ -1,1 +1,2 @@
-Welcome to the berryaudio wiki!
+Welcome to the berryaudio wiki! 
+[docs.berryaudio.org](docs.berryaudio.org)
